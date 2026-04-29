@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <h1>JavaScript</h1>
+
+   
+
+    <label for="myname">Name</label> <br>
+     
+    <input type="text" id="myname"> <br> <br>
+
+    <button id="btn">Submit</button>
+
+     <p id="myPtag"></p>
+     <p id="name"></p>
+     <p id="age"></p>
+     <p id="isStudent"></p>
+
+    
+    <script>
+        //professional Way
+        //document.getElementById("myPtag").innerText=`Hello Batch 71`;
+        //debug
+        //alert("Hello Batch 71 from alert");
+        //console.log("Hello Batch");
+        
+        
+        // let name="hasan";           //string
+        // let age=22;                 //number
+        // let isStudent=true;         //boolean 
+
+        // console.log(name);
+        // alert(name);
+
+        // document.getElementById("name").innerText=`My name is ${name}.`;  
+        // document.getElementById("age").innerText=`I am ${22} years old`;
+        // document.getElementById("isStudent").innerText=`Am I student:${isStudent}`;
+
+        // console.log(typeof name);
+        // console.log(typeof age);
+        // console.log(typeof isStudent);
+
+        
+        // javeScript input
+
+        // let nameinput = prompt("input your name");
+        // console.log(nameinput);
+
+
+            document.getElementById("btn").onclick=function(){
+            let n = document.getElementById("myname").value;
+            console.log(n);
+            document.getElementById("name").innerText=`My Name is ${n}`;
+        }
+        
+        
+    </script>
+
+</body>
+</html>
