@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+
+<body>
+    <script>
+        //============ Function Start=============
+
+        function Fullname() {
+            let firstname = "Masud";
+            let lastname = "Hasan";
+            console.log(firstname + " " + lastname);
+            document.write(`<p>${firstname} ${lastname}</p>`)
+
+        }
+        Fullname()
+
+
+        function Fullname(firstname, lastname) {
+            document.write(`<p>${firstname} ${lastname}</p>`)
+            console.log(firstname + " " + lastname);
+
+        }
+        Fullname("Ajim", "Ali")
+
+
+        function add(a, b) {
+            return a + b;
+        }
+        function sub(a, b) {
+            return a - b;
+        }
+        console.log(add(10, 15), sub(30, 15));
+        document.write(`<h1>${add(10, 15)} ${sub(30, 15)}</h1>`);
+
+
+        function Hello(name = "Guest") {
+            return `Assalamalaikum ${name}`;
+        }
+        console.log(Hello("Reon"));
+        document.write(`<p>${Hello("Tasin")}</P>`);
+        console.log(Hello());
+
+
+        function calclator(a, op, b) {
+            if (op == "+") {
+                return a + b;
+            } else if (op == "-") {
+                return a - b;
+            }
+        }
+        console.log(calclator(10, "+", 20));
+        console.log(calclator(35, "-", 20));
+        document.write(`<h1>${calclator(150, "+", 170)} ${calclator(70, "-", 35)}`);
+
+
+
+        function totalcost(price, Qty) {
+            return price * Qty;
+        }
+        console.log(totalcost(5, 15));
+        document.write(`<h1>${totalcost(5, 15)}</h1>`);
+
+
+
+        //============= same arrow function===============
+
+        const fullname = (firstname, lastname) => {
+            return firstname + " " + lastname;
+        }
+        console.log(fullname("Hasan", "ali"));
+        document.write(`<p>${fullname("Hasan", "Ali")}</p>`);
+
+
+        const abc = (name) => {
+            return name;
+        }
+        console.log(abc("Ajim"));
+        document.write(`<p>${abc("Ajim")}</p>`);
+
+
+        const fullname1 = (firstname, lastname) => {
+            return firstname + " " + lastname;
+        }
+        console.log(fullname1("Najim", "Ali"));
+        document.write(`<p>${fullname1("Najim", "Ali")}</p>`);
+
+
+
+        const fullname2 = (firstname, lastname) => firstname + " " + lastname;
+        console.log(fullname2("Kajim", "ALi"));
+        document.write(`<p>${fullname2("kajim", "Ali")}</p>`);
+
+
+
+        const fullname3 = firstname => firstname;
+        console.log(fullname3("Tajim"));
+        document.write(`<p>${fullname3("Tajim")}`);
+
+
+        const fullname4 = () => "Tajim Khan";
+        console.log(fullname4());
+        document.write(`<p>${fullname4()}`);
+
+
+
+        //====================Callback Function=======//
+
+        function Hello(name, callback) {
+            return `Hello ${name} ${callback}`;
+        }
+        function goTo() {
+            return "Go To Your Room"
+        }
+        console.log(Hello("Hasan", goTo()));
+
+
+
+        function Hello1(name, callback) {
+            return `Hello ${name} ${callback()}`;
+        }
+        let output = Hello1("Masud", () => { return "valo hoye jaw" });
+        console.log(output);
+
+
+        //=====================Recersive Function===============//
+
+        function Start() {
+            setTimeout(() => {
+                let date = new Date();
+                console.log(date.toLocaleTimeString());
+                Start()
+            }, 1000)
+        }
+        Start()
+
+
+
+        let time = 5;
+        function cdf(name){
+            document.write(`${name}`);
+            time--;
+            if(time == 0){
+                return;
+            }
+            cdf("Masud Hasan")
+        }
+        cdf("Masud Hasan")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

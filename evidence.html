@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+</head>
+
+<body>
+
+    <h1>Prime Number</h1>
+    <input type="number" id="number" placeholder="Enter a Number"> <br> <br>
+    <button id="btn">Submit</button>
+    <h2 id="Result"></h2>
+
+    <script>
+        // document.querySelector("#btn").onclick = function () {
+        //     let inputValue = document.querySelector("#number").value;
+        //     let output = document.querySelector("#Result");
+
+        //     function isPrime(number) {
+        //         if (number < 2) return false;
+        //         for (let i = 2; i < number; i++){
+        //             if(number % i == 0){
+        //                 return false;
+        //             }
+        //         }
+        //         return true;
+        //     }
+        //     output.innerText = isPrime(inputValue) ? `${inputValue} is a Prime Number` : `${inputValue} is not a Prime Number`;
+        // }
+
+        //====================================Break==================
+
+        // document.querySelector("#btn").onclick = function(){
+        //     let inputValue = document.querySelector("#number").value;
+        //     let output = document.querySelector("#Result");
+
+            // function isPrime(number){
+        //         if(number < 2)return false;
+        //         for(let i = 2; i < number; i++){
+        //             if(number % i == 0){
+        //                 return false;
+        //             }
+        //         }
+        //         return true;
+        //     }
+        //     output.innerText = isPrime(inputValue) ? `${inputValue} is a prime Number` : `${inputValue} is not a prime Number`;
+        // }
+
+        //=================== Factorial Number===============
+
+            // document.querySelector("#btn").onclick = function(){
+            //     let inputValue = document.querySelector("#number").value;
+            //     let output = document.querySelector("#Result");
+
+            //     function fac(number){
+            //         let Result = 1;
+            //         for(let i = 1; i <= number; i++){
+            //             Result *= i;
+            //         }
+            //         return Result;
+            //     }
+            //     output.innerText = fac(inputValue);
+            // }
+
+        //=====================================================
+
+        document.querySelector("#btn").onclick = function(){
+            let inputValue = document.querySelector("#number").value;
+            let output = document.querySelector("#Result");
+
+            function fac(number){
+                let result = 1;
+                for(i = 1; i <= number; i++){
+                    result *= i;
+                }
+                return result;
+            }
+            output.innerText = fac(inputValue);
+        }
+    </script>
+</body>
+
+</html>

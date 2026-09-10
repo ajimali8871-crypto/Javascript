@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //======================
+        //object Destructing
+        //======================
+
+        const person = {
+            firstName: "Ajim",
+            lastName: "Ali",
+            age: 25,
+            gender: "Male",
+            isStudent: true,
+            hobbies: ["reading", "coding", "Football"],
+            address: {
+                street: "123Main St",
+                city: "New York",
+                zip: "1001"
+            },
+            fullName: function () {
+                return this.firstName + " " + this.lastName;
+            }
+        };
+
+        // const { firstName, lastName, address: { zip, city, street }, hobbies } = person;
+        // console.log(city);
+
+
+        // Basic Destructuring
+        const { firstName, age } = person;
+        console.log(firstName);
+        console.log(age);
+
+        // Renaming while destructuring
+        const { lastName: surname } = person;
+        console.log(surname);
+
+        // Nested Destructuring
+        const { address: { city, zip } } = person;
+        console.log(city);
+        console.log(zip);
+
+        // Default Value
+        const { gender = "Not specified" } = person;
+        console.log(gender);
+
+
+        //===============================
+        // Array Destructuring
+        //================================
+
+        const arr = [10, 20, 30, 40, 20, 100];
+
+        // Basic Destructuring
+        const [a, b, c] = arr;
+        console.log(a);
+        console.log(b);
+
+        // Skipping Items
+        const [, , third] = arr;
+        console.log(third);
+
+        // Default value
+        const [x = 1, y = 2, z = 3, p = 4, q = 5] = arr;
+        console.log(p);
+        console.log(q);
+        console.log(x);
+
+        // rest operator
+
+        //==================================
+        //  Spread Operator (Objects)
+        //===========================================
+
+        // Copy object (Shallow)
+        const copyPerson = { ...person };
+        console.log(copyPerson);
+
+        // Update/Override one property
+        const UpdatePerson = {
+            ...person,
+            age: 40,
+            isStudent: false,
+        };
+        console.log(UpdatePerson);
+
+        // Replace nested object (will remove other keys)
+        const updateStreet = {
+            ...person,
+            address: {
+                street: "124 Shankar"
+            }
+        }
+        console.log("update street", updateStreet);
+
+        //  Proper way: Keep old keys with spread
+        const fixedAddress = {
+            ...person,
+            address: {
+                ...person.address,
+                zip: 123,
+            }
+        }
+        console.log(fixedAddress.address);
+
+        //=============================
+        //  Spread Operator (Arrays)
+        //===============================
+
+        const num = [1, 2, 3];
+        const newNum = [...num, 4, 5];
+        console.log(newNum);
+
+        // Merge two arrays
+        const arr1 = [16, 42];
+        const arr2 = [75, 65];
+        const merged = [...arr1, ...arr2];
+        console.log(merged);
+
+        // Copy array
+        const copyArr = [...arr];
+        console.log(copyArr);
+
+        //=========================================
+        //  Function Parameter Destructuring
+        //======================================
+
+        function printinfo({ firstName, age }) {
+            console.log(`${firstName} is ${age} years old`);
+        }
+        printinfo(person);
+
+        //===============================
+        //  Shallow Copy vs Deep Copy
+        //==============================
+
+        const Shallow = { ...person };
+
+        Shallow.firstName = "Habib";
+        Shallow.address.city = "Dhaka";
+        console.log("Original:", person.address.city);
+        console.log(Shallow);
+        console.log(person);
+
+
+        const Deep = JSON.parse(JSON.stringify(person));
+        Deep.address.city = "Safe City";
+        console.log("Original(after deep):", person);
+        console.log("Deep copy:", Deep); 
+    
+
+
+    </script>
+</body>
+
+</html>

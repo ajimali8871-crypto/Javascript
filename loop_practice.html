@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Times Table</h1>
+
+    <input type="number" id="num"> <br> <br>
+    <button id="btn">Submit</button>
+    <div id="output"></div>
+
+    <script>
+        // 1. print number form 1 to 10
+
+        function Number() {
+            for (let i = 1; i <= 10; i++) {
+                console.log(i);
+                document.write("<div>" + i + "</div>");
+            }
+        }
+        Number()
+
+        // 2. Print even numbers from 2 to 100
+
+        function evenNumber() {
+            for (let i = 1; i <= 10; i++) {
+                if (i % 2 == 0) {
+                    console.log(i);
+                    document.write("<div>" + i + "</div>");
+                }
+            }
+        }
+        evenNumber()
+
+        // 3. Print odd numbers from 1 to 99
+
+        function oddNumber() {
+            for (let i = 1; i <= 10; i++) {
+                if (i % 2 == 1) {
+                    console.log(i);
+                    document.write("<div>" + i + "</div>");
+                }
+            }
+        }
+        oddNumber()
+
+        // 4. print together odd number and even number 
+
+        function numbers() {
+            for (let i = 1; i <= 10; i++) {
+                if (i % 2 != 0) {
+                    console.log(`odd number = ${i}`);
+                } else {
+                    console.log(`even number = ${i}`);
+
+                }
+            }
+        }
+        numbers()
+
+        // 5. Print numbers from 100 to 1
+
+        function nuber1() {
+            for (let i = 10; i >= 1; i--) {
+                console.log(i);
+
+            }
+        }
+        nuber1()
+
+        // 6. Print the multiplication table of a given number
+
+        let num = Number(prompt("Give me a number"));
+        for (let i = 1; i <= 10; i++) {
+            console.log(`${num} x ${i} = ${num * i}`);
+        }
+
+        document.getElementById("btn").onclick = () => {
+
+            let Number = document.getElementById("num").value;
+
+            let abc = " ";
+            for (let i = 1; i <= 10; i++) {
+                abc += `<div>${Number} x ${i} = ${Number * i}</div>`
+            }
+            document.getElementById("output").innerHTML = abc;
+        }
+
+        // 7. Print the sum of numbers from 1 to 100
+
+        let sum = 0;
+        for (let i = 1; i <= 10; i++) {
+            sum += i;
+        }
+        console.log(sum);
+
+        // 7. Print the factorial of a number
+
+        let fnum = 5;
+        let result = 1;
+
+        for (let i = 1; i <= fnum; i++) {
+            result *= i;
+        }
+        console.log(result);
+
+        // 9. Check if a number is prime
+
+        function primeNumber(number) {
+
+            if (number < 2) { return false }
+
+            for (let i = 2; i < number; ++i) {
+                if (number % i == 0) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        let n = Number(prompt("number"));
+        if (primeNumber(n)) {
+            console.log(n + " " + " is  prime number");
+
+        } else {
+            console.log(n + " " + " is not a prime number");
+
+        }
+
+
+    </script>
+</body>
+
+</html>

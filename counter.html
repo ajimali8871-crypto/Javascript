@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: rgb(108, 59, 155);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+        }
+
+        .btn:hover {
+            background-color: blueviolet;
+        }
+
+        #counter_value {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <h1 id="counter_value">0</h1>
+
+        <button class="btn" id="inc_id">Increase</button>
+        <button class="btn" id="res_id">Reset</button>
+        <button class="btn" id="dec_id">Decrase</button>
+
+    </div>
+
+    <script>
+        let counter = 0;
+        let counter_value = document.getElementById("counter_value");
+        let incase = document.getElementById("inc_id");
+        let reset = document.getElementById("res_id");
+        let decase = document.getElementById("dec_id");
+
+        incase.onclick = function () {
+            counter++;
+            counter_value.innerText = counter;
+
+        }
+        reset.onclick = function () {
+            counter = 0;
+            counter_value.innerText = counter;
+        }
+        decase.onclick = function () {
+            counter--;
+            counter_value.innerText = counter;
+        }
+
+
+    </script>
+</body>
+
+</html>

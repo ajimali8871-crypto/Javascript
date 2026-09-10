@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        //============creating an object literal
+        let person = {
+            firstName: "John",
+            lastName: "Dio",
+            age: 26,
+            isStudent: true,
+        }
+        let person1 = {
+            firstName: "ajim",
+            lastName: "ali",
+            age: 26,
+            isStudent: true,
+            fullName: function () {
+                console.log(this.firstName + " " + this.lastName);
+
+            }
+        }
+
+        // constructor
+        function person3(firstName, lastName, age, isStudent) {
+            this.firstName = firstName;
+            this.lastName = lastName;
+            this.age = age;
+            this.isStudent = isStudent;
+            this.fullName = function () {
+                console.log(this.firstName + " " + lastName);
+
+            }
+        }
+
+        // prototype
+        person3.prototype.fullName = function () {
+            console.log(this.firstName + " " + this.lastName);
+
+        }
+
+        let jayed = new person3("jayed", "khan", 26, true)
+        let masud = new person3("masud", "khan", 26, true)
+        console.log(jayed);
+
+        // class constructor
+        class PersonBluprint {
+            constructor(firstName, lastName, age, isStudent) {
+                this.firstName = firstName;
+                this.lastName = lastName;
+                this.age = age;
+                this.isStudent = isStudent;
+            }
+            fullName() {
+                console.log(this.firstName + " " + this.lastName);
+            }
+        }
+
+        let khalid = new PersonBluprint("khalid", "Hasan", 22, true);
+
+        khalid.fullName();
+        person1.fullName();
+        masud.fullName();
+
+        console.log(khalid);
+        console.log(jayed);
+        
+        
+
+    
+    </script>
+</body>
+
+</html>

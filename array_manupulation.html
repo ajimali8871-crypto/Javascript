@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CRUD</h1>
+    <script>
+        let product = {id:5, Name: "pen", Price: 15, img:"pen.jpg", qty:1, drescription:"good"};
+        let products = [
+                {id:1, Name: "pen", Price: 15, img:"pen.jpg", qty:1, drescription:"good"},
+                {id:2, Name: "pencil", Price: 20, img:"pencil.jpg", qty:1, drescription:"good"},
+                {id:3, Name: "notebook", Price: 25, img:"notebook.jpg", qty:1, drescription:"good"},
+                {id:4, Name: "boxfood", Price: 30, img:"boxfood.jpg", qty:1, drescription:"good"},
+        ];
+
+        //read
+        products.forEach((product)=>{
+            console.log(product);
+            
+        });
+
+        //update
+        products = products.map((product)=>{
+                if(product.id == 3){
+                    return{...product, Price:35}
+                }
+                return product;
+        });
+        console.log(products);
+        
+
+        //delete
+        products = products.filter((product)=>{
+            return product.id !=4;
+        });
+        console.log("Delete", products);
+
+        //create
+        products.push(product);
+        console.log("create", products);
+        
+        
+        
+    </script>
+</body>
+</html>

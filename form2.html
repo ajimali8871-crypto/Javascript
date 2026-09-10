@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="f" name="f" style="width: 400px; margin: 0 auto; background-color: lightgray; padding: 20px;">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
+        <br>
+       <div>
+         <label for="city">City:</label>
+        <select name="city" id="city">
+            <option value="Dhaka">Dhaka</option>
+            <option value="Khulna">Khulna</option>
+            <option value="Barishal">Barishal</option>
+            <option value="Rajshahi">Rajshahi</option>
+        </select>
+       </div>
+       <br>
+       <div>
+        <label for="gender">Gender:</label>
+        <label for="Male"><input type="radio" id="Male" value="Male" name="gender" checked>Male</label>
+        <label for="Female"><input type="radio" id="Female" value="Female" name="gender">Female</label>
+       </div>
+       <br>
+       <div>
+        <label for="subject">Subject:</label>
+       <label for="Bangla"><input type="checkbox" id="Bangla" value="Bangla" name="subject">Bangla</label>
+       <label for="English"><input type="checkbox" id="English" value="English" name="subject">English</label>
+       <label for="Math"><input type="checkbox" id="Math" value="Math" name="subject">Math</label>
+       <label for="ICT"><input type="checkbox" id="ICT" value="ICT" name="subject">ICT</label>
+       </div>
+       <br>
+       <div>
+        <label for="comment">Comment:</label>
+        <textarea style="vertical-align: middle;" name="comment" id="comment"></textarea>
+       </div>
+       <br>
+       <div>
+        <input type="submit">
+       </div>
+    </form>
+
+    <script>
+    //    let form = document.getElementById("f");
+    //    form.onsubmit = function(e){
+    //     e.preventDefault();
+
+    //     let name = form.name.value;
+    //     let email = form.email.value;
+    //     let city = form.city.value;
+    //     let genders = form.gender;
+    //     let selectedgender = "";
+    //     let subjects = form.subject;
+    //     let selectedsubject = "";
+    //     let comment = form.comment.value;
+
+        // for(gender of genders){
+        //     if(gender.checked){
+        //         selectedgender = gender.value;
+        //     }
+        // }
+        // for(subject of subjects){
+        //     if(subject.checked){
+        //         selectedsubject += subject.value +",";
+        //     }
+        // }
+
+
+        // let w = window.open("", "_blank", "width=200,height=200");
+        //     w.document.write(`<h4>Name:${name}</h4>`);
+            // w.document.write(`<p>Email:${email}</p>`);
+            // w.document.write(`<p>City:${city}</p>`);
+            // w.document.write(`<p>Gender:${selectedgender}</P>`);
+            // w.document.write(`<p>Subject:${selectedsubject}</P>`);
+            // w.document.write(`<p>Comment:${comment}</P>`);
+            // w.document.write(`<button onclick = "self.close()">close</button>`);
+            // w.document.write(`<button onclick = "print()">print</button>`);
+
+
+    //    }
+
+    //=======================================================
+
+            let form = document.getElementById("f");
+            form.onsubmit = function(e){
+                e.preventDefault();
+
+                let name = form.name.value;
+                let email = form.email.value;
+                let city = form.city.value;
+                let genders = form.gender;
+                let selectedgender = "";
+                let subjects = form.subject;
+                let selectedsubject = "";
+                let comment = form.comment.value;
+
+                for(gender of genders){
+                    if(gender.checked){
+                        selectedgender = gender.value;
+                    }
+                }
+                for(subject of subjects){
+                    if(subject.checked){
+                        selectedsubject = subject.value;
+                    }
+                }
+
+
+                let w = window.open("", "_blanck", "widht=200,height=200");
+                    w.document.write(`<h4>Name:${name}</h4>`);
+                    w.document.write(`<p>Email:${email}</p>`);
+                    w.document.write(`<p>City:${city}</p>`);
+                    w.document.write(`<p>Gender:${selectedgender}</p>`);
+                    w.document.write(`<p>Subject:${selectedsubject}</p>`);
+                    w.document.write(`<p>Comment:${comment}</P>`);
+                    w.document.write(`<button onclick ="self.close()">close</button>`);
+                    w.document.write(`<button onclick ="print()">print</button>`);
+
+
+            }
+
+
+    </script>
+</body>
+</html>

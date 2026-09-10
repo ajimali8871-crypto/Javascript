@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Method</title>
+</head>
+
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <td>No</td>
+                <td>Name</td>
+            </tr>
+        </thead>
+        <tbody id="body">
+
+        </tbody>
+    </table>
+
+    <script>
+        // 9. forEach() - Iterates over an array
+
+        Fruits = ["Apple", "Banana", "Mango", "Orange"];
+        let html = ``;
+        Fruits.forEach((f_name, i) => {
+            i++;
+            html += `
+            <tr>
+                <td>${i}</td>
+                <td>${f_name}</td>
+            </tr>
+            `;
+        }
+
+        )
+
+        document.getElementById("body").innerHTML = html;
+
+        // important javascript array methods
+
+        let numbers = [1, 2, 3, 4, 5];
+        let fruits = ["Apple", "Banana", "Chery", "Date"];
+
+        let students = [
+            { name: "Hasan", gender: "male", roll: 1, class: 1, address: "Dhaka", hobies: ["read", "prayer", "play"] },
+            { name: "Masud", gender: "male", roll: 2, class: 1, address: "Dhaka", hobies: ["read", "prayer", "play"] },
+            { name: "Monika", gender: "female", roll: 3, class: 1, address: "khulna", hobies: ["read", "prayer", "play"] },
+            { name: "Nasrin", gender: "female", roll: 4, class: 1, address: "Dhaka", hobies: ["read", "prayer", "play"] },
+
+        ];
+
+        let foods = [
+            ["Mango", "Banana"],
+            ["potato", "tomato"],
+            ["beef", "Mutton"],
+            ["hilsha", "magur"],
+        ];
+
+
+        //===========================================
+
+        fruits.forEach((fruits, index) => {
+            console.log(index);
+        });
+
+        //=============================================
+
+        // 1. push() - Adds elements to the end
+
+        console.log(numbers);
+        console.log(fruits);
+
+        numbers.push(6);
+        fruits.push("Pinapple");
+
+        console.log(numbers);
+        console.log(fruits);
+
+        // 2. pop() - Removes the last element
+
+        console.log(numbers);
+        console.log(fruits);
+
+        numbers.pop();
+        fruits.pop();
+
+        console.log(numbers);
+        console.log(fruits);
+
+        // 3. unshift() - Adds element to the begining
+
+        console.log(numbers);
+        console.log(fruits);
+
+        numbers.unshift(0);
+        fruits.unshift("Amra");
+
+        console.log(numbers);
+        console.log(fruits);
+
+        // 4. shift() - Removes the first element
+
+        console.log(numbers);
+        console.log(fruits);
+
+        numbers.shift();
+        fruits.shift();
+
+        console.log(numbers);
+        console.log(fruits);
+
+
+        // 5. concat() - Merges two arrey
+
+        console.log(numbers);
+        console.log(fruits);
+
+        let a = numbers.concat(fruits);
+        let b = [...numbers, ...fruits];        //... spread operator
+
+        console.log(a);
+        console.log(b);
+        console.log(fruits);
+
+        // 6. slice() -  Extracts a section of an array
+
+        let number = [1, 2, 3, 4, 5];
+        let fruit = ["Apple", "Banana", "Chery", "Date"];
+
+        let x = number.slice(2, 4);
+        let y = fruit.slice(1, 3);
+
+        console.log(x);
+        console.log(y);
+        console.log(fruit);
+
+        // 7 . indexof() - Finds the  index of an element first element
+
+        let c = number.indexOf(4);
+        let d = fruit.indexOf("Chery");
+
+        console.log(c);
+        console.log(d);
+
+        // 8. includes() - Checks if an array contains an element
+
+        let e = fruit.includes("Apple");
+        let f = fruit.includes("Jam");
+        console.log(e);
+        console.log(f);
+
+        // 10. map() - Creates a new array by transforming each element
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

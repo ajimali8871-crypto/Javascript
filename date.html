@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // date-time-examples.js
+
+        // 1. Create a date object for current date and time
+        const now = new Date();
+        console.log("Current Date & Time:", now);
+
+        // 2. Create a specific date
+        const birthday = new Date(`2000-01-01`);
+        console.log("Specific Date(Birthday):", birthday);
+
+        // 3. Extract parts of the date
+        console.log("Year:", now.getFullYear());
+        console.log("Month (0-11):", now.getMonth());
+        console.log("Date (Day Of Month):", now.getDate());
+        console.log("Day of week (0-6):", now.getDay());
+        console.log("Hours:", now.getHours());
+        console.log("Minutes:", now.getMinutes());
+        console.log("Secounds:", now.getSeconds());
+
+        // 4. Modify parts of the date===========getTime==============
+        let futureDate = new Date();
+        futureDate.setFullYear(2030);
+        futureDate.getMonth(11);
+        futureDate.getDate(25);
+        console.log("Modified Future Date:", futureDate);
+        //===================setTime===================================
+        let futureDate1 = new Date();
+        futureDate.setFullYear(2030);
+        futureDate.setMonth(11);
+        futureDate.setDate(25);
+        console.log("Modified Future Date:", futureDate1);
+
+        // 5. Date to timestamp (milliseconds since Jan 1, 1970)
+        const timestamp = now.getTime();
+        console.log("timestamp)(ms):", timestamp);
+
+        // 6. Difference between two dates
+        const startDate = new Date(`2025-01-01`);
+        const endDate = new Date(`2025-03-16`);
+        const diffms = endDate - startDate;
+        const diffdays = diffms; //(1000 * 60 * 60 * 24);
+        console.log(`Difference: ${diffdays} days`);
+
+        // 7. Formatting dates
+        console.log("Date String:", now.toDateString());
+        console.log("Time String:", now.toTimeString());
+        console.log("ISO Formate:", now.toISOString());
+        console.log("Local Date:", now.toLocaleDateString());
+        console.log("Local Time:", now.toLocaleTimeString());
+
+        // 8. Countdown example (until New Year)
+        const newYear = new Date(`2027-01-01`);
+        const timelefims = newYear - now;
+        const daysleft = Math.floor(timelefims / (1000 * 60 * 60 * 24));
+        console.log(`Days New Year 2027: ${daysleft} days.`);
+
+        //9. Real-time clock (updates every second)
+        setInterval(() => {
+            const time = new Date();
+            console.log("Time Now:", time.toLocaleTimeString());
+        }, 1000);
+
+        setInterval(() => {
+            const time = new Date();
+            document.write(`<h1>${time.toLocaleTimeString()}</h1>`)
+        }, 1000);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

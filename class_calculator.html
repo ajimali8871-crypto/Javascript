@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        //====================calculator===========
+
+        class Calculator {
+            number = 100;
+            constructor(avalue, bvalue) {
+                this.a = avalue;
+                this.b = bvalue;
+            }
+            add() {
+                return this.a + this.b;
+            }
+            sub(b) {
+                return this.number - b;
+            }
+            static mul(a, b) {
+                return a * b;
+            }
+            static div(a, b) {
+                return a / b;
+            }
+        }
+
+        let cal = new Calculator(10, 20);
+        console.log(cal.add());
+        console.log(cal.sub(20));
+        console.log(Calculator.mul(45, 2));
+        console.log(Calculator.div(60, 4));
+
+        //===================Car======================
+
+        class Car {
+            constructor(name, price, year) {
+                this.name = name;
+                this.price = price;
+                this.year = year;
+            }
+        }
+        let BMW = new Car("BMW", 50000, 2026);
+        let Toyato = new Car("Toyato", 50000, 2026);
+        console.log(BMW);
+        console.log(Toyato);
+
+        //=================animal=======================
+
+        // class Animal{
+        //     constructor(name, age, habitaint){
+        //         this.name = name;
+        //         this.age = age;
+        //         this.habitaint = habitaint;;
+        // //     }
+        // }
+        // let dog = new Animal("dog", 12, "land");
+        // console.log(dog);
+
+        //=======================inheritance class==============
+
+        class Animal {
+            constructor(name, age, habitaint) {
+                this.name = name;
+                this.age = age;
+                this.habitaint = habitaint;
+            }
+            speak(language) {
+                return `${this.name} speaks in ${language}`;
+            }
+        }
+        let cat = new Animal("cat", 26, "land");
+        console.log(cat.speak("Barks"));
+
+        //=========inheritance========
+
+        class Human extends Animal {
+            constructor(name, age, habitaint, vacciend, owner) {
+                super(name, age, habitaint)
+                this.vacciend = vacciend;
+                this.owner = owner;
+            }
+        }
+        let khalid = new Human("Khalid", 26, "land", true, "Rashed");
+        console.log(khalid.name, khalid.age, khalid.habitaint, khalid.vacciend, khalid.speak("English"));
+
+        //===============polymorphim============
+
+        class pet extends Animal {
+            constructor(name_value, avarage_age_value, habitant_value, isVaccenied, owner_name) {
+                super(name_value, avarage_age_value, habitant_value)
+                this.isVaccenied = isVaccenied;
+                this.owner_name = owner_name;
+            }
+            // polymorphim overiding  parents method
+            speak(){
+                return `${this.name} Barks in evening`;
+            }
+            walk(){
+                return `${this.name} walks is park 7`;
+            }
+        }
+        let kutta = new pet ("kutta", 16, "land", true);
+        console.log(kutta.speak(), kutta.walk());
+        
+
+    </script>
+</body>
+
+</html>

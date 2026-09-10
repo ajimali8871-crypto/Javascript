@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ControlStructure</title>
+</head>
+
+<body>
+    <!-- <label for="result">Enter Your Number</label><br>
+    <input type="text" id="result" name="result"><br>
+    <button id="btn">Submit</button><br>
+    <h1 id="output_id"></h1> -->
+
+
+    <label for="nuber1">Number1</label>
+    <input type="text" id="number1"> <br>
+    <label for="nuber2">Number2</label>
+    <input type="text" id="number2"> <br>
+    <label for="nuber3">Number3</label>
+    <input type="text" id="number3"> <br> <br>
+    <button id="btn">Submit</button>
+
+    <h2 id="output_id"></h2>
+
+    <script>
+        document.getElementById("btn").onclick = function () {
+            let result = Number(document.getElementById("result").value);
+            let output = document.getElementById("output_id");
+
+            if (result <= 100) {
+                if (result >= 80) {
+                    output.style.color = "green";
+                    output.innerText = "A+";
+                } else if (result >= 70) {
+                    output.style.color = "green";
+                    output.innerText = "A";
+                } else if (result >= 60) {
+                    output.style.color = "green";
+                    output.innerText = "A-";
+                }
+                else {
+                    output.style.color = "red";
+                    output.innerText = "Fail";
+                }
+
+            }
+            else {
+                output.innerText = "invalid number"
+                output.style.color = "red";
+            }
+        }
+
+
+        //  ====================
+
+        // let a = 100;
+        // let b = 50;
+        // let c = 60;
+
+
+        // if (a > b && a > c) {
+        //     console.log("Largest Numer is: " + a);
+        // }
+        // else if (b > a && b > c) {
+        //     console.log("Largest number is: " + b)
+        // }
+        // else {
+        //     console.log("Smallest Number is: " + c)
+        // }
+
+
+        //================== output =====//
+
+        // let d = Number(prompt("Enter your 1st number"));
+        // let e = Number(prompt("Enter your 2nd number"));
+        // let f = Number(prompt("Enter your 3rd number"));
+
+
+        // if (d > e && d > f) {
+        //     console.log(`${b} is the biggest number: ${d}, {e}, {f}`);
+        // }
+        // else if (e > d && e > f) {
+        //     console.log(`${e} is the biggest number: ${d}, ${e}, ${f}`);
+        // }
+        // else {
+        //     console.log(`${f} is the biggest number: ${d}, ${e}, ${f}`);
+        // }
+
+        //========================= disply print =======/////
+
+        document.getElementById("btn").onclick = function () {
+            let a = Number(document.getElementById("number1").value);
+            let b = Number(document.getElementById("number2").value);
+            let c = Number(document.getElementById("number3").value);
+
+            let output = document.getElementById("output_id");
+
+            if (a > b && a > c) {
+                output.innerText = `${a} is the big number: ${a}, ${b}, ${c}`;
+            }
+            else if (b > a && b > c) {
+                output.innerText = `${b} is the big number: ${a}, ${b}, ${c}`;
+            }
+            else {
+                output.innerText = `${c} is the big number: ${a}, ${b}, ${c}`;
+            }
+        }
+
+        //================= switch =========///
+
+        switch (new Date().getDay()) {
+            case 1:
+                console.log("Today is Monday");
+                break;
+            case 2:
+                console.log("Today is Tuesday");
+                break;
+            case 3:
+                console.log("Today is Wednesday");
+                break;
+            case 4:
+                console.log("Today is Thursday");
+                break;
+            case 5:
+                console.log("Today is Friday");
+                break;
+            case 6:
+                console.log("Today is saturday");
+                break;
+            case 7:
+                console.log("Today is Sunday");
+            default:
+                console.log("Today is Sunday");
+        }
+
+        //  ========================
+
+
+        // ====================//
+        //loop
+        //for loop
+
+        //intiaization
+        //condition
+        //increment
+        //========== for loop ===============
+
+        for (let i = 1; i <= 5; i++) {
+            console.log(`${i} I Love Bangladeh`);
+        }
+
+        for (let i = 5; i >= 1; i--) {
+            console.log(i);
+        }
+
+        // ========== while loop =======///
+
+            // let i= 1;
+            // while(i<=5){
+            //     console.log(`${i} We are Bangladehi!`);
+            //     i++;
+            // }
+
+            // let password = "1234";
+            // let input = "";
+            // let times = 3;
+
+            // while(password != input){
+            //     input = prompt(`Enter your Password. you have ${times} chance`);
+            //     times--;
+
+            //     if(times == 0){
+            //         alert("you have entered wrong to many times");
+            //         break;
+            //     }
+            // }
+
+
+    //================== do while loop ==========//
+
+            let j = 1;
+            do{
+                console.log(`${j} ajim`);
+                j++;
+            }while(j<=5);
+
+            let foods = [];
+            let input = "";
+
+            do{
+                input = prompt("Enter your food name")
+                foods.push(input);
+            }while(input != "exit")
+            console.log(foods);
+
+            //=====  foreach loop ====////
+
+            let students = ["Hasan", "Khalid", "Mahmud"]
+            students.forEach(student => {
+                document.write("<p> Name: " + student + "<p/>");
+            })
+
+            for (let i = 0; i < students.length; i++){
+                document.write("<p> Name: " + students[i] + "<p/>");
+            }
+
+            for(stu of students){
+                document.write(`<p> Name: ${stu} <p/>`)
+            }
+    </script>
+</body>
+
+</html>

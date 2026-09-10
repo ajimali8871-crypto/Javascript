@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <h1>Crud</h1>
+    <button onclick="addproduct(product)" class="btn btn-primary">Add Product</button>
+    <div class="container">
+        <div class="row gap-5 cards_show">
+
+        </div>
+    </div>
+</body>
+<script>
+    let product = { id: 5, Name: "pen", Price: 15, img: "mobile.jpg", qty: 1, drescription: "good" };
+    let products = [
+        { id: 1, Name: "pen", Price: 15, img: "pen.jpg", qty: 1, drescription: "good" },
+        { id: 2, Name: "pencil", Price: 20, img: "pencil.jpg", qty: 1, drescription: "good" },
+        { id: 3, Name: "notebook", Price: 25, img: "notebook.jpg", qty: 1, drescription: "good" },
+        { id: 4, Name: "boxfood", Price: 30, img: "boxfood.jpg", qty: 1, drescription: "good" },
+    ];
+    printproduct()
+
+    // //delete
+    // function deleteproduct(id) {
+    //     products = products.filter((product) => {
+    //         return product.id != id;
+    //     });
+    //     printproduct()
+    // };
+
+    //read
+    // function printproduct() {
+    //     let html = "";
+    //     products.forEach((product) => {
+    //         html += `
+    //         <div class="col-md-3">
+    //             <div class="card" style="width: 18rem;">
+    //                 <img src="image/${product.img}" class="card-img-top" alt="...">
+    //                 <div class="card-body">
+    //                     <h5 class="card-title">${product.Name}</h5>
+    //                     <p class="card-text">${product.Price}</p>
+    //                 </div>
+    //                 <div class="card-footer">
+    //                   <a href="#" class="btn btn-primary">Add To Card</a>
+    //                   <a onclick="deleteproduct(${product.id})" class="btn btn-danger">Delete</a>
+    //                 </div>                 
+    //             </div>
+    //         </div>
+    //         `;
+    //     });
+    //     document.querySelector(".cards_show").innerHTML = html;
+    // };
+
+    // //update
+    // function updateproduct() {
+    //     products = products.map((product) => {
+    //         if (product.id == 3) {
+    //             return { ...product, Price:35}
+    //         }
+    //         return product;
+    //     });
+    //     printproduct();
+    // }
+    // updateproduct();
+
+
+    // // Create
+    // function addproduct(product) {
+    //     products.push(product);
+    //     printproduct()
+    // }
+
+
+    //==========================================
+
+    //delete
+    function deleteproduct(id) {
+        products = products.filter((product) => {
+            return product.id != id;
+        })
+        printproduct()
+    }
+
+    //read
+    function printproduct() {
+        let html = "";
+        products.forEach((product) => {
+            html += `
+            <div class="card" style="width: 18rem;">
+         <img src="image/${product.img}" class="card-img-top" alt="...">
+         <div class="card-body">
+         <h5 class="card-title">${product.Name}</h5>
+         <p class="card-text">${product.Price}</p>
+        </div>
+        <div>
+            <a href="#" class="btn btn-primary">Add To Card</a>
+            <a onclick = "deleteproduct(${product.id})" class="btn btn-danger">Delete</a>
+        </div>
+        </div>
+            `;
+        })
+        document.querySelector(".cards_show").innerHTML=html;
+    }
+
+    //update
+    function updateproduct(){
+        products = products.map((product)=>{
+            if(product.id ==3){
+                return {...product, Price:55}
+            }
+            return product;
+        })
+        printproduct()
+    }
+    updateproduct()
+
+    // create 
+    function addproduct(product){
+        products.push(product);
+        printproduct()
+    }
+
+</script>
+
+</html>

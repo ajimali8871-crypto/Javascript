@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Demo</title>
+</head>
+
+<body>
+    <h1>Registration Form</h1>
+
+    <form>
+        <fieldset>
+            <legend>Form Rigister</legend>
+            <label for="my_name">Name</label>
+            <input type="text" id="my_name">
+            <br>
+            <br>
+            <label for="my_age">Age</label>
+            <input type="number" id="my_age">
+            <br>
+            <br>
+            <label for="my_email">Email</label>
+            <input type="email" id="my_email">
+            <br>
+            <br>
+            <label for="my_address">Address</label>
+            <input type="text" id="my_address">
+            <br>
+            <br>
+            <button type="submit" id="btn">Submit</button>
+            <button type="reset" id="btn_reset">Reset</button>
+        </fieldset>
+    </form>
+
+    <h3 id="p_name"></h3>
+    <h3 id="p_age"></h3>
+    <h3 id="p_email"></h3>
+    <h3 id="p_address"></h3>
+
+
+
+    <script>
+        document.getElementById("btn").onclick=function(event){
+            event.preventDefault();
+
+            let name=document.getElementById("my_name").value;
+            let age=document.getElementById("my_age").value;
+            let email=document.getElementById("my_email").value;
+            let address=document.getElementById("my_address").value;
+
+            console.log(name, age, email, address);
+
+            document.getElementById("p_name").innerText=`Name: ${name}`;
+            document.getElementById("p_age").innerText=`Age: ${age}`;
+            document.getElementById("p_email").innerText=`Email: ${email}`;
+            document.getElementById("p_address").innerText=`Address: ${address}`;
+
+          
+            document.getElementById("my_name").value="";
+            document.getElementById("my_age").value="";
+            document.getElementById("my_email").value="";
+            document.getElementById("my_address").value="";
+        }
+
+
+        function emailValidation(){
+            let pattern = /^(?!\d)(?!_)[a-zA-Z0-9_]{4, }[@][a-z]{3, }[.][a-z]{2, }$/;
+            let email = document.getElementById("my_email").value;
+            if(pattern.test(email)){
+                console.log("valid email");
+                
+            }else{
+                console.log("Invalid email");
+                
+            }
+        }
+
+          // +880 1912 978598;
+            function validatePhone(){
+                let pattern= /^\+880[0-9]{4}-?[\d]{6}$/;
+                let phone=document.getElementById("phone").value;
+                if(pattern.test( phone)){
+                console.log("valid phone");
+              }else{
+                 console.log("Invalid phone");
+              }
+            }
+            
+    </script>
+
+</body>
+</html>

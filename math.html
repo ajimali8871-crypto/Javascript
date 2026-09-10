@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        // Important JavaScript Math and Number Methods
+
+        // Math Methods
+        console.log("math methods");
+
+        // 1. Math.abs() - Returns absolute value
+        console.log(Math.abs(-10));
+
+        // 2. Math.round() - Rounds to the nearest integer
+        console.log(Math.round(6.5));
+        console.log(Math.round(6.4));
+
+        // // 3. Math.floor() - Rounds down
+        console.log(Math.floor(4.9));
+
+        // 4. Math.ceil() - Rounds up
+        console.log(Math.ceil(4.1));
+
+        // 10. Math.trunc() - Removes decimal part
+        console.log(Math.trunc(4.9));
+
+        // 5. Math.sqrt() - Returns square root
+        console.log(Math.sqrt(25));
+
+        // 6. Math.pow() - Returns base raised to exponent
+        console.log(Math.pow(2, 4));
+
+        // 7. Math.max() - Returns the maximum value
+        console.log(Math.max(30, 20, 40));
+
+        // 8. Math.min() - Returns the minimum value
+        console.log(Math.min(10, 35, 75));
+
+        // 9. Math.random() - Returns a random number between 0 and 1
+        console.log(Math.floor(Math.random() * (100 - 1 + 1)));
+
+        // Generate a random integer between a range (Example: 1 to 100)
+        function getRandom(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+        console.log(getRandom(50, 100));
+
+        //========================================================================
+
+        //Number Method
+        console.log("number method")
+
+        // // 1. Number.isInteger() - Checks if value is an integer
+        console.log(Number.isInteger(10));
+        console.log(Number.isInteger(10.5));
+
+        // // // 2. Number.isNaN() - Checks if value is NaN
+        console.log(Number.isNaN(NaN));
+        console.log(Number.isNaN(10));
+
+        // // 3. Number.parseInt() - Converts string to integer
+        console.log(Number.parseInt("123.654"));
+
+        // // 4. Number.parseFloat() - Converts string to floating point number
+        console.log(Number.parseFloat(124.854));
+
+        // // // 5. toFixed() - Rounds number to fixed decimal places
+        let num = 5.9674;
+        console.log(num.toFixed(2));
+
+        // // 6. toPrecision() - Formats number to a specified length
+        console.log(num.toPrecision(3));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

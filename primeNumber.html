@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #btn{
+            padding: 8px 12px;
+            border: none;
+            outline: none;
+            background-color: brown;
+            color: #fff;
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        #btn:hover{
+            background-color: blueviolet;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Prime Number</h1>
+    <input type="number" id="num" placeholder="Enter a Number"> <br> <br>
+    <button id="btn">Submit</button>
+    <h2 id="result"></h2>
+
+    <script>
+        // document.querySelector("#btn").onclick = function(){
+        //     let inputValue = document.querySelector("#num").value;
+        //     let output = document.querySelector("#result");
+        //  if(number < 2)return false;
+
+        //         for(let i = 2; number<i; i++){
+        
+        //     function isPrime(number){
+        //            if(number % i == 0){
+        //                 return false;
+        //             }
+        //         }
+        //         return true;
+        //     }
+        //     output.innerText = isPrime(inputValue) ? `${inputValue} is a Prime Number` : `${inputValue} is not a prime Number`;
+        // }
+
+        //=========================================
+
+        // document.querySelector("#btn").onclick=function(){
+        //     let validNumber = document.querySelector("#num").value;
+        //     let output = document.querySelector("#result");
+
+        //     function isPrime(number){
+        //         if(number < 2)return false;
+        //         for(let i = 2; number<i; i++){
+        //             if(number % i ==0){
+        //                 return false;
+        //             }
+        //         }
+        //         return true;
+        //     }
+        //     output.innerText = isPrime(validNumber)?`${validNumber} is prime Number`:`${validNumber} not a prime number`;
+        // }
+
+        //======================================================
+
+        // document.querySelector("#btn").onclick=function(){
+        //     let validNumber = document.querySelector("#num").value;
+        //     let output = document.querySelector("#result");
+
+        //     function isPrime (number){
+        //         if(number<2)return false;
+
+        //         for(let i=2; number<i; i++){
+        //             if(number % i ==0){
+        //                 return false;
+        //             }
+        //         }
+        //         return true;
+        //     }
+        //     output.innerText = isPrime(validNumber)?`${validNumber} is prime number`:`${validNumber} is not a prime number`;
+        // }
+
+        //============Factorial Number=============
+
+        
+
+        // document.querySelector("#btn").onclick = function(){
+        //     let number = document.querySelector("#num").value;
+            // let output = document.querySelector("#result")
+
+            // function fac(n){
+                // let result = 1;
+                // for(let i=1; i<= n; i++){
+        //             result *= i;
+        //         }
+        //         return result;
+        //     }
+        //     output.innerText = fac(number);
+        // }
+
+        //================================
+        // document.querySelector("#btn").onclick = function(){
+        //     let number = document.querySelector("#num").value;
+        //     let output = document.querySelector("#result");
+
+        //     function fac(n){
+        //         let result = 1;
+        //         for(let i=1; i<=n; i++){
+        //             result *= i;
+        //         }
+        //         return result;
+        //     }
+        //     output.innerText = fac(number);
+        // }
+
+        //===============================================
+
+        // document.querySelector("#btn").onclick=function(){
+        //     let number = document.querySelector("#num").value;
+        //     let output = document.querySelector("#result");
+
+        //     function fac(n){
+        //         result = 1;
+                // for(let i= 1; i<=n; i++){
+                //     result *= i;
+                // }
+                // return result;
+        //     }
+        // //     // output.innerText= fac(number);
+        // }
+
+        //======================================
+
+        // for(let i=1; i<=5; i++){
+        //     console.log(i);
+        //     document.write(`<p>${i}</p>`);
+            
+        // }
+
+        //===================Even Number==============
+
+    //     for(let i=1; i<=10; i++){
+    //         if(i%2==0){
+    //             console.log(i);
+    //     }
+    // }
+
+    //=================odd number====
+
+    // for(let i=1; i<=10; i++){
+    //     if(i%2!=0){
+    //         console.log(i);
+            
+    //     }
+    // }
+
+    //===========sum====
+
+    // let sum=0;
+    // for(i=1; i<=5; i++){
+        // sum += i;
+    // }
+    // console.log(sum);
+
+    //challange 1 to 20 number odd
+
+    // for(let i=1; i<=20; i++){
+        // if(i%2 !=0){
+        //     console.log(i);
+            
+        // }
+    // }
+
+//=======reverse number====
+
+        // for(let i=10; 1<=i; i--){
+            // console.log(i);
+            
+        // }
+
+    //===============
+
+    // for(i=5; 1<=i; i--){
+        // console.log(i);
+        
+    // }
+
+    //===========condition number======
+
+        // for(i=1; i<=10; i++){
+        //     if(i%2==0){
+        //         console.log(i);
+                
+        //     }
+        // }
+    
+        // for(i=1; i<=10; i++){
+        //     if(i%2 !=0){
+        //         console.log(i);
+                
+        //     }
+        // }
+
+    // ============= 3remainder ======
+
+    // for(i=1; i<=20; i++){
+    //     if(i % 3 ==0){
+    //         console.log(i);
+            
+        // }
+    // }
+
+    //===== 3kore barate chaile===
+
+    // for(i=1; i<=20; i += 3){
+    //          console.log(i);
+
+    // }
+
+    // for(i=1; i<=20; i++){
+    //     if(i%3==0){
+    //         console.log(i);
+            
+    //     }
+    // }
+    
+
+    </script>
+</body>
+</html>
